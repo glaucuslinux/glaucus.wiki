@@ -4,6 +4,18 @@ If you've already downloaded one of (currently) two provided glaucus img files, 
 1. login as your normal regular user (you know the one you're using to login your display manager or login manager, the one that has access to X, DISPLAY, GUI...)
 
 2. Make sure `qemu` is installed and run the following:
-```zsh
+
+```shell
 qemu-system-x86_64 -hda glaucus-core.img
+```
+
+3. type in `glaucus` as the user and leave the password empty and press `enter` and you should be in!
+
+(Hardware detection isn't working yet since I still have to figure out how to get suckless smdev, nldev, nlmon and nltrigger to work nicely, but it's priority is high on the TODO list)
+
+# Source glaucus
+After having built glaucus with `-march=native` in `scripts/Variables` run the following:
+
+```shell
+qemu-system-x86_64 -enable-kvm -hda glaucus.img
 ```
