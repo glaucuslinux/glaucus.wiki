@@ -1,1 +1,0 @@
-glaucus has a certain naming scheme.
