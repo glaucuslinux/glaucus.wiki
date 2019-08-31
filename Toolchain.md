@@ -24,6 +24,6 @@ In order to build glaucus, you need to build a cross-compilation toolchain. And 
 ## Building Instructions
 After having created the glaucus user and cloned the glaucus repository into `/home/glaucus`, you'll need to grep all the git submodules of the cerata above:
 
-  cd /home/glaucus
+    cd /home/glaucus
 
 `time dash scripts/toolchain/run.sh`
