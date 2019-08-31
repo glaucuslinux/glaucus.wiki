@@ -34,7 +34,10 @@ glaucus core is made up of 23 cerata built in the following order:
 ### The Required Time for Building
 The entire build process takes around 20 minutes for the core cerata.
 
-### Numbers (using the extreme optimizations listed in `scripts/variables` including the dangerous Ofast!)
+### Numbers
+
+These numbers are obtained after using the extreme optimizations listed in `scripts/variables` including the dangerous Ofast!
+
 * Size: The resulting glaucus system is around 23MB in size (you can manually remove `/usr/share` to remove the documentation and `/usr/cerata` to remove cerata information and save an additional 6MB, making the final size of `glaucus-core` around 18MB).
 * RAM Usage: The resulting glaucus system requires less than 6MB of RAM to boot (but 32MB is recommended because it's QEMU's limit, and in case you wanted to do some work). The entire system uses around 5-6MB of RAM when idle, and around 8-10MB when used normally.
 * CPU Usage: Almost non-existent when in idle
