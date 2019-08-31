@@ -30,3 +30,11 @@ The core system is made up of 22 cerata:
 * s6-linux-init (the newer versions > 1.0)
 * s6-rc
 * glaucus-s6-boot-scripts
+
+## The Required Time for Building
+The entire build process takes around 20 minutes for the core cerata.
+
+## Numbers
+* Size: The resulting glaucus system is around 18MB in size
+* RAM Usage: The resulting glaucus system requires less than 6MB of RAM to boot and around 32MB to run smoothly.
+* CPU Usage: Almost non-existent when in idle
