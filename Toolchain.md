@@ -8,3 +8,15 @@ In order to build glaucus, you need to build a cross-compilation toolchain. And 
 * Graphite loop optimizations with latest upstream ISL
 * Link Time Optimization (LTO)
 * Zstandard (zstd) compression for LTO bytecode (Zlib as a fallback compression method and is used only when zstd compression isn't possible)
+
+## Cerata (Order is honored)
+* linux
+* binutils
+* gmp
+* mpfr
+* mpc
+* gcc (first build)
+* musl
+* isl
+* zstd
+* gcc (second and final build)
