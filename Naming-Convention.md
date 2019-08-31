@@ -1,5 +1,6 @@
 # _Glaucus bennettae_
 ![_Glaucus bennettae_](http://www.nudibranch.com.au/images8/0280f.jpg)
+Copyright ©2003-2019 Gary Cobb and contributing photographers
 
 Named after the smallest (and most venemous) sea slug in the world _Glaucus bennettae_, glaucus is an extremely minimal and highly optimized suckless Linux distribution built from scratch.
 
