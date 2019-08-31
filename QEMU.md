@@ -1,0 +1,1 @@
+This page describes how to setup a working QEMU configuration for glaucus.
