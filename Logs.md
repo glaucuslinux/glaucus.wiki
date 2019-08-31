@@ -1,0 +1,1 @@
+This page describes the process in which glaucus stores log files for the build process.
