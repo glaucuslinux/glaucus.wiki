@@ -10,13 +10,13 @@ In order to build glaucus, you need to build a cross-compilation toolchain. And 
 * Zstandard (zstd) compression for LTO bytecode (Zlib as a fallback compression method and is used only when zstd compression isn't possible)
 
 ## Cerata (Order is honored)
-* linux
-* binutils
-* gmp
-* mpfr
-* mpc
-* gcc (first build)
-* musl
-* isl
-* zstd
-* gcc (second and final build)
+1. linux
+2. binutils
+3. gmp
+4. mpfr
+5. mpc
+6. gcc (first build)
+7. musl
+8. isl
+9. zstd
+10. gcc (second and final build)
