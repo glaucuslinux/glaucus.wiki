@@ -1,3 +1,4 @@
+# _Glaucus bennettae_
 ![_Glaucus bennettae_](http://www.nudibranch.com.au/images8/0280f.jpg)
 
 Named after the smallest (and most venemous) sea slug in the world _Glaucus bennettae_, glaucus is an extremely minimal and highly optimized suckless Linux distribution built from scratch.
@@ -10,4 +11,5 @@ Just like the animal, glaucus has the following:
 * `genus`: other projects that fork glaucus or build on top of it
 * `fleet`: refers to all distros based on glaucus
 
-A custom screenfetch-like command that shows an ASCII image of the animal with X number of cerata (with `X` being the actual number of cerata installed in glaucus, meaning that the ASCII image changes whenever a cerata is added/removed) is in the TODO list for enthusiasts' bragging rights.
+## TODO
+* A custom screenfetch-like command that shows an ASCII image of the animal with X number of cerata (with `X` being the actual number of cerata installed in glaucus, meaning that the ASCII image changes whenever a cerata is added/removed) is in the TODO list for enthusiasts' bragging rights.
