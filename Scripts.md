@@ -1,0 +1,1 @@
+Describes the contents of the scripts directory.
