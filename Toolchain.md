@@ -26,5 +26,18 @@ After having created the glaucus user and cloned the glaucus repository into `/h
 
 ```shell
 cd /home/glaucus
+```
+
+Now run:
+```shell
 time dash scripts/toolchain/run.sh
 ```
+
+## Time of Compilation
+It should take anywhere from 70 to 90 minutes on a mid-tier CPU for the toolchain to build successfully.
+
+For example, it takes anywhere from 65 to 75 minutes on my Intel Core i7 4700MQ.
+
+Please report the time it took to build the toolchain here:
+* Email: firasuke@gmail.com
+* Reddit: [r/glaucus](https://www.reddit.com/r/glaucus)
