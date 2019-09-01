@@ -8,13 +8,14 @@ If you've already downloaded one of (currently) two provided glaucus img files, 
 
 1. login as your normal regular user (you know the one you're using to login your display manager or login manager, the one that has access to X, DISPLAY, GUI...)
 
-2. Make sure `qemu` is installed and run the following if you've downloaded the glaucus core:
+2. Make sure `qemu` is installed and run the following:
+  * if you've downloaded the glaucus core:
 
 ```shell
 qemu-system-x86_64 -enable-kvm -hda glaucus-core-x86_64-31082019.img
 ```
 
-  Or the following if you've downloaded glaucus extra:
+  * Or the following if you've downloaded glaucus extra:
 
 ```shell
 qemu-system-x86_64 -enable-kvm -hda glaucus-extra-x86_64-01092019.img
