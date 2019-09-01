@@ -14,7 +14,7 @@ If you've already downloaded one of (currently) two provided glaucus img files, 
 qemu-system-x86_64 -enable-kvm -hda glaucus-core-x86_64-31082019.img
 ```
 
-    Or the following if you've downloaded glaucus extra:
+  Or the following if you've downloaded glaucus extra:
 
 ```shell
 qemu-system-x86_64 -enable-kvm -hda glaucus-extra-x86_64-01092019.img
