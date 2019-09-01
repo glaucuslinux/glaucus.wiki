@@ -1,6 +1,6 @@
 * [Home](https://github.com/firasuke/glaucus/wiki)
   * [Introduction](https://github.com/firasuke/glaucus/wiki/Introduction)
-  * [Naming Convention](https://github.com/firasuke/glaucus/wiki/Naming Convention)
+  * [Naming Convention](https://github.com/firasuke/glaucus/wiki/Naming-Convention)
 
 * [Cerata](https://github.com/firasuke/glaucus/wiki/Cerata)
 
