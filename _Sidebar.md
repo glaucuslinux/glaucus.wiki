@@ -1,6 +1,8 @@
 * [Home](https://github.com/firasuke/glaucus/wiki)
+  * [Artwork](https://github.com/firasuke/glaucus/wiki/Artwork)
   * [Introduction](https://github.com/firasuke/glaucus/wiki/Introduction)
   * [Naming Convention](https://github.com/firasuke/glaucus/wiki/Naming-Convention)
+  * [Screenshots]()
 * [Cerata](https://github.com/firasuke/glaucus/wiki/Cerata)
 * [Installation](https://github.com/firasuke/glaucus/wiki/Installation)
   * [Source glaucus (Recommended)]()
