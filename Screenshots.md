@@ -7,6 +7,15 @@
   ![lightweight](https://github.com/firasuke/glaucus/raw/master/screenshots/lightweight.png)
 
 
+## Minimal and Clean Supervision Tree
+
+* glaucus also comes with a `s6-svscan`-based supervision tree that's both minimal and clean:
+
+  ![top](https://github.com/firasuke/glaucus/raw/master/screenshots/top.png)
+
+  ![top2](https://github.com/firasuke/glaucus/raw/master/screenshots/top2.png)
+
+
 ## Minimal and Clean Root Filesystem
 
 * glaucus uses the latest Filesystem Hierarchy Standard (FHS) and has a minimal and clean root filesystem
