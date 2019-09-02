@@ -6,6 +6,7 @@
 * [Artwork](https://github.com/firasuke/glaucus/wiki/Artwork)
 * [Cerata](https://github.com/firasuke/glaucus/wiki/Cerata)
   * [Ceras](https://github.com/firasuke/glaucus/wiki/Ceras)
+  * [Patches](https://github.com/firasuke/glaucus/wiki/Patches)
 * [Installation](https://github.com/firasuke/glaucus/wiki/Installation)
   * [Source glaucus (Recommended)]()
   * [Binary glaucus]()
