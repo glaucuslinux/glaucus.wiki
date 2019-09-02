@@ -44,3 +44,9 @@
 21. Replace *_CFLAGS and *_LIBS with CFLAGS/CPPFLAGS and LIBS only and see if it works.
 
 22. Disable Libdatrie and libthai support from pango and see if it works
+
+23. Harden the toolchain and executables (SSP and PIE)
+
+24. A simple package manager with the name Radula
+
+25. gcompat for running glibc executables on musl
