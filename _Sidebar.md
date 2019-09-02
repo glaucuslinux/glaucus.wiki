@@ -26,6 +26,7 @@
     * [Clean]()
     * [Construct]()
     * [Run]()
+  * [Radula](https://github.com/firasuke/glaucus/wiki/Radula)
   * [Update](https://github.com/firasuke/glaucus/wiki/Update)
   * [Variables](https://github.com/firasuke/glaucus/wiki/Variables)
 * [Screenshots](https://github.com/firasuke/glaucus/wiki/Screenshots)
