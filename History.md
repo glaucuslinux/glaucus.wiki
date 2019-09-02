@@ -6,7 +6,7 @@
 
 * So I started experimenting with the lightest possible alternatives to the current tools used in creating cross-compilation toolchains.
 
-* The initial stage of trial and error took around 8 months. I tried every possible toolchain combination with compilers ranging from `tcc`, `scc`, `pcc` and `gcc` to binary utilities ranging from `elfutils`, `elftoolchain` and `binutils` to standard C libraries ranging from `dietlibc` and `musl`.
+* The initial stage of trial and error took around 8 months. I tried every possible toolchain combination with compilers ranging from `tcc`, `scc`, `pcc` and `gcc` to binary utilities ranging from `elfutils`, `elftoolchain` and `binutils` to standard C libraries ranging from `uClibc`, `uClibc-ng`, `dietlibc` and `musl`.
 
 * The initial goal was to test each combination, and attempt a complete build of all suckless sbase tools followed by libressl.
 
