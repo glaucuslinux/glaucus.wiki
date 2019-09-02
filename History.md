@@ -10,14 +10,14 @@
 
 * The initial goal was to test each combination, and attempt a complete build of all suckless sbase tools followed by libressl.
 
-* I noticed that `tcc` was really fast but failed to build all suckless sbase tools and libressl and thus failed the test. `pcc` was a close contender as it passed the test successfully, but the resulting binaries were noticeably bigger than `gcc`'s even at the same optimization level. So I stuck to `gcc` for the compiler.
+* I noticed that `tcc` was really fast but failed to build all suckless sbase tools and libressl and thus failed the test. `pcc` was a close contender as it passed the test successfully, but the resulting binaries were noticeably bigger than `gcc`'s even at the same optimization level. So I was stuck with `gcc` for the compiler.
 
-* As for binary utilities, I ditched `elftoolchain` in favor of `elfutils` but then found out that `elfutils` doesn't work well with `gcc` hence `binutils` was the only option.
+* As for the binary utilities, I ditched `elftoolchain` in favor of `elfutils` because the project wasn't as active, but then found out that `elfutils` doesn't work well with `gcc`; hence, `binutils` was the only option left.
 
 * One year later, the goal was accomplished. snail booted successfully and ran in under 1MB of RAM.
 
   ![snail](https://github.com/firasuke/glaucus/raw/master/screenshots/snail.png)
 
-* However, snail was extreme, it used `dash` as its shell, suckless sbase and ubase for userland and sinit/svc. The root filesystem was also read-only. So glaucus was born!
+* However, snail was extreme, it used an extremely minimal kernel configuration (based on DOTSLASHLINUX kernel configuration guides) and `dash` as its sole shell, suckless sbase and ubase for userland and sinit/svc as an init system/service manager respectively. The root filesystem was also read-only.
 
 * glaucus is an attempt to fix snail and turn it into a usable distribution that's not only extremely lightweight, but also highly optimized for performance and much more convenient.
