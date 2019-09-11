@@ -36,8 +36,11 @@ Just like the animal, glaucus has the following:
 
 * `sacs`: multiple directories that hold the build result of multiple `cerata
 
-* `venom`: a single directory that contains the final xz tarball of a `sac` along with a checksum file that hashes its contents, both of which are obtained after running `envenomate` 
+* `venom`: a single directory that contains the final xz tarball of a `sac` along with a checksum file that hashes its contents, both of which are obtained after running `envenomate`
 
+* `voyager`: a ceras maintainer
+
+* `voyagers`: multiple cerata maintainers
 
 ## TODO
 
