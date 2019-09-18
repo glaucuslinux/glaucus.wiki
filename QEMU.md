@@ -12,13 +12,17 @@ If you've already downloaded one of (currently) two provided glaucus img files, 
   * if you've downloaded the glaucus core:
 
 ```shell
-qemu-system-x86_64 -enable-kvm -hda glaucus-core-x86_64-31082019.img
+qemu-system-x86_64 \
+  -enable-kvm \
+  -hda glaucus-core-x86_64-31082019.img
 ```
 
   * Or the following if you've downloaded glaucus extra:
 
 ```shell
-qemu-system-x86_64 -enable-kvm -hda glaucus-extra-x86_64-01092019.img
+qemu-system-x86_64 \
+  -enable-kvm \
+  -hda glaucus-extra-x86_64-01092019.img
 ```
 
 3. type in `glaucus` as the user and leave the password empty and press `enter` and you should be in!
@@ -32,7 +36,10 @@ After having built glaucus with `-march=native` in `scripts/Variables` run the f
 
 2. Run the following (don't forget to add `-cpu host` or you'll get a kernel panic):
 ```shell
-qemu-system-x86_64 -enable-kvm -cpu host -hda glaucus.img
+qemu-system-x86_64 \
+  -enable-kvm \
+  -cpu host \
+  -hda glaucus.img
 ```
 
 # TODO
