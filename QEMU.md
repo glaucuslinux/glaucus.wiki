@@ -25,7 +25,7 @@ qemu-system-x86_64 \
   -hda glaucus-extra-x86_64-01092019.img
 ```
 
-3. type in `glaucus` as the user and leave the password empty and press `enter` and you should be in!
+3. type in `root` as the user and leave the password empty and press `enter` and you should be in!
 
 (Hardware detection isn't working yet since I still have to figure out how to get suckless smdev, nldev, nlmon and nltrigger to work nicely, but it's priority is high on the TODO list)
 
