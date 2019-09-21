@@ -3,10 +3,13 @@
   * [Introduction](https://github.com/firasuke/glaucus/wiki/Introduction)
   * [Naming Convention](https://github.com/firasuke/glaucus/wiki/Naming-Convention)
   * [Philosophy](https://github.com/firasuke/glaucus/wiki/Philosophy)
+
 * [Artwork](https://github.com/firasuke/glaucus/wiki/Artwork)
+
 * [Cerata](https://github.com/firasuke/glaucus/wiki/Cerata)
   * [Ceras](https://github.com/firasuke/glaucus/wiki/Ceras)
   * [Patches](https://github.com/firasuke/glaucus/wiki/Patches)
+
 * [Chroot](https://github.com/firasuke/glaucus/wiki/Chroot)
   * [Ceras]()
 * [Cross](https://github.com/firasuke/glaucus/wiki/Cross)
