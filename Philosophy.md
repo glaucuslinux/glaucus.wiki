@@ -1,0 +1,6 @@
+- Small
+- High Performance
+- Active
+- Bleeding Edge
+- Automated
+- Non-GNU
