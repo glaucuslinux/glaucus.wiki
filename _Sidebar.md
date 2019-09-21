@@ -12,14 +12,18 @@
 
 * [Chroot](https://github.com/firasuke/glaucus/wiki/Chroot)
   * [Ceras]()
+
 * [Cross](https://github.com/firasuke/glaucus/wiki/Cross)
   * [Ceras]()
+
 * [Installation](https://github.com/firasuke/glaucus/wiki/Installation)
   * [Source glaucus (Recommended)]()
   * [Binary glaucus]()
+
 * [Logs](https://github.com/firasuke/glaucus/wiki/Logs)
   * [System Logs](https://github.com/firasuke/glaucus/wiki/System-Logs)
   * [Toolchain Logs](https://github.com/firasuke/glaucus/wiki/Toolchain-Logs)
+
 * [Scripts](https://github.com/firasuke/glaucus/wiki/Scripts)
   * [Chroot Scripts]()
     * [Clean]()
@@ -45,7 +49,11 @@
   * [Radula](https://github.com/firasuke/glaucus/wiki/Radula)
   * [Update](https://github.com/firasuke/glaucus/wiki/Update)
   * [Variables](https://github.com/firasuke/glaucus/wiki/Variables)
+
 * [Screenshots](https://github.com/firasuke/glaucus/wiki/Screenshots)
+
 * [System](https://github.com/firasuke/glaucus/wiki/System)
+
 * [TODO](https://github.com/firasuke/glaucus/wiki/TODO)
+
 * [Toolchain](https://github.com/firasuke/glaucus/wiki/Toolchain)
