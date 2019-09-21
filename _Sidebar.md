@@ -29,10 +29,12 @@
     * [Clean]()
     * [Construct]()
     * [Run]()
+
   * [Cross Scripts]()
     * [Clean]()
     * [Construct]()
     * [Run]()
+
   * [System Scripts](https://github.com/firasuke/glaucus/wiki/System-Scripts)
     * [Clean]()
     * [Configure]()
@@ -42,12 +44,16 @@
     * [Prepare]()
     * [Run]()
     * [USB]()
+
   * [Toolchain Scripts](https://github.com/firasuke/glaucus/wiki/Toolchain-Scripts)
     * [Clean]()
     * [Construct]()
     * [Run]()
+
   * [Radula](https://github.com/firasuke/glaucus/wiki/Radula)
+
   * [Update](https://github.com/firasuke/glaucus/wiki/Update)
+
   * [Variables](https://github.com/firasuke/glaucus/wiki/Variables)
 
 * [Screenshots](https://github.com/firasuke/glaucus/wiki/Screenshots)
