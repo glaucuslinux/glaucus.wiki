@@ -17,7 +17,7 @@ One thing you need to understand is that glaucus shouldn't cloned by your regula
 ## Things to Keep in Mind
 * Building all glaucus cerata from source requires at least 30GB of free space
 * Uses the latest and greatest upstream sources with minor to no changes (closest to upstream as possible)
-* The build process is inspired from LFS, CLFS and ALFS
+* The build process is inspired from LFS, CLFS, ALFS and recently MLFS
 * The build process is entirely automated
 * Please make sure that `bash`, `dash`, `rsync`, `patch`, `sed`, `awk` and `install` are installed
 * cerata currently have 3 different designs for their `ceras` scripts, but only one is currently the latest (the other two will be moved to the new style once I get this native toolchain to work):
