@@ -19,7 +19,7 @@ One thing you need to understand is that glaucus shouldn't cloned by your regula
 * Uses the latest and greatest upstream sources with minor to no changes (closest to upstream as possible)
 * The build process is inspired from LFS, CLFS and ALFS
 * The build process is entirely automated
-* Please make sure that `bash`, `dash`, `rsync`, `patch` and `sed` are installed
+* Please make sure that `bash`, `dash`, `rsync`, `patch`, `sed`, `awk` and `install` are installed
 * cerata currently have 3 different designs for their `ceras` scripts, but only one is currently the latest (the other two will be moved to the new style once I get this native toolchain to work):
   1. The oldest design is a single ceras file in any cerata folder (example cerata/svc/ceras). This is similar to crux's Pkgfiles, as it includes some information about the package before running the `build()` command.
   2. The older design which is also a singe ceras script that contains 4 different functions (prepare && configure && build && install). Not only it is hard to specify these per cerata, but it'll result in the build process failing if any command shared the same function names (you may see `prepare` or `prepare_toolchain` or `prepare_cross` or `prepare_system` for the implementation of the prepare function for different purposes, all these refer to the older design.
