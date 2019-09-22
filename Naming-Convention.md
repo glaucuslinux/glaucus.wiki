@@ -38,9 +38,23 @@ Just like the animal, glaucus has the following:
 
 * `venom`: a single directory that contains the final xz tarball of a `sac` along with a checksum file that hashes its contents, both of which are obtained after running `envenomate`
 
-* `voyager`: a ceras maintainer
+* `voyager`: a glaucus tester or a ceras maintainer
 
-* `voyagers`: multiple cerata maintainers
+* `voyagers`: multiple glaucus testers of multiple cerata maintainers
+
+
+I'm considering adding these, as flavours for glaucus:
+
+* `bennettae`: the smallest version of glaucus available, built with the most extreme size optimization flags available and consists only of packages required to get it to boot (should be under 10 MB in size).
+
+* `atlanticus`: the main version of glaucus available, built with the most extreme performance optimization flags available and consists only of packages required to get a sway WM to work (a wayland only distribution or with minimal Xorg cerata required to get sway to work).
+
+* `albino` or `glaucus-libre` or `libreglaucus` or `libre` or `white`: a libre version of glaucus atlanticus that hasn't been tainted with proprietary software (there exists a white albino non-pigmented glaucus atlanticus, see the image below):
+
+![_albino Glaucus atlanticus_](http://www.seaslugforum.net/images/m22627b.jpg)
+With full credits, Copyright ©2009-2019 Orellana, E.R., http://www.seaslugforum.net
+
+* `thompsoni`: the most secure version of glaucus available, built and optimized for security purposes
 
 ## TODO
 
