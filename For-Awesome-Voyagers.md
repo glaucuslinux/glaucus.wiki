@@ -13,7 +13,7 @@ In this section I'll describe the process of setting the glaucus environment.
 
 # Cloning glaucus
 
-One thing you need to understand is that glaucus shouldn't cloned by your regular into a regular directory in your regular user's home folder. Instead, you're expected to create a new user with the name `glaucus`, and clone glaucus as its home directory (not into, the home of the glaucus user is the git repo itself).
+One thing you need to understand is that glaucus shouldn't be cloned by your regular user into a directory in your regular user's home folder. Instead, you're expected to create a new user with the name `glaucus`, and clone glaucus as its home directory (not into, the home of the glaucus user is the git repo itself).
 
 
 ## Things to Keep in Mind
