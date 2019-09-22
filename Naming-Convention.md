@@ -52,9 +52,10 @@ I'm considering adding these, as flavours for glaucus:
 * `albino` or `glaucus-libre` or `libreglaucus` or `libre` or `white`: a libre version of glaucus atlanticus that hasn't been tainted with proprietary software (there exists a white albino non-pigmented glaucus atlanticus, see the image below):
 
 ![_albino Glaucus atlanticus_](http://www.seaslugforum.net/images/m22627b.jpg)
+
 With full credits, Copyright ©2009-2019 Orellana, E.R., http://www.seaslugforum.net
 
-* `thompsoni`: the most secure version of glaucus available, built and optimized for security purposes
+* `thompsoni`: the most secure version of glaucus available, built and optimized for maximum security
 
 ## TODO
 
