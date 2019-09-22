@@ -26,9 +26,9 @@ Just like the animal, glaucus has the following:
 
 * `fleet`: distributions based on glaucus combined
 
-* `genus`: a single project forked from glaucus
+* `genus`: a single glaucus flavor or a single project forked from glaucus
 
-* `genera`: multiple projects forked from glaucus
+* `genera`: multiple glaucus flavors or multiple projects forked from glaucus
 
 * `radula`: the package manager
 
@@ -43,7 +43,7 @@ Just like the animal, glaucus has the following:
 * `voyagers`: multiple glaucus testers of multiple cerata maintainers
 
 
-I'm considering adding these, as flavours for glaucus:
+I'm also considering adding these, as flavors for glaucus:
 
 * `bennettae`: the smallest version of glaucus available, built with the most extreme size optimization flags available and consists only of packages required to get it to boot (should be under 10 MB in size).
 
