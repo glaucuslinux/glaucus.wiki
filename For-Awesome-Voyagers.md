@@ -10,9 +10,11 @@ checking for library containing strerror... configure: error: Link tests are not
 
 In this section I'll describe the process of setting the glaucus environment.
 
+
 # Cloning glaucus
 
 One thing you need to understand is that glaucus shouldn't cloned by your regular into a regular directory in your regular user's home folder. Instead, you're expected to create a new user with the name `glaucus`, and clone glaucus as its home directory (not into, the home of the glaucus user is the git repo itself).
+
 
 ## Things to Keep in Mind
 * Building all glaucus cerata from source requires at least 30GB of free space
@@ -24,6 +26,7 @@ One thing you need to understand is that glaucus shouldn't cloned by your regula
   1. The oldest design is a single ceras file in any cerata folder (example cerata/svc/ceras). This is similar to crux's Pkgfiles, as it includes some information about the package before running the `build()` command.
   2. The older design which is also a singe ceras script that contains 4 different functions (prepare && configure && build && install). Not only it is hard to specify these per cerata, but it'll result in the build process failing if any command shared the same function names (you may see `prepare` or `prepare_toolchain` or `prepare_cross` or `prepare_system` for the implementation of the prepare function for different purposes, all these refer to the older design.
   3. The latest design which is the one used now and the current working one. It contains a `ceras` folder for every cerata (for example gcc has `gcc/ceras`) which is a folder than contains several `*.ceras` scripts intended for the different 4 purposes of glaucus (`cross`, `toolchain`, `chroot` and `system`). Some cerata might not be used in the chroot process but only in `cross` and `system` for example, hence they'll only have a `cross.ceras` and a `system.ceras`, so it's not necessary to have all 4, as only one will run depending on the building script being run). The `ceras` folder also contains a `ceras` file (similar name, yes I know...) that contains the information for any given cerata (it uses the latest upstream repo if available, and a secured https version of it if available, it also has checksums for tarball cerata (these checksums are only for tarballed sources and not for cerata resulting from the build process), also all licenses for all cerata are included (without exception) as this should help create a libre version of glaucus in the future).
+
 
 ## 0. Creating the `glaucus` user and group
 Run the following commands as root (you can skip the first command if `/etc/login.def` contains `USERGROUPS_ENAB yes` which is the default behaviour): 
@@ -47,6 +50,7 @@ Next login as `glaucus`:
 su - glaucus
 ```
 
+
 ## 1. Clone the `glaucus` Repository
 Remember that you're supposed to clone glaucus as your home directory. To do that just make sure that glaucus's home folder is empty:
 ```shell
@@ -62,6 +66,7 @@ Now simply logout and then relogin as glaucus to source the `.bashrc` and `.bash
 
 After you've logged back in, double check that your `.bashrc` and `.bash_profile` are being sourced. Your main shell should be `bash` and you must ensure that `dash` is installed as all scripts are POSIX and run using `dash`.
 
+
 ## 2. Initialize
 Now you need to populate your home directory (glaucus repo clone). Simply run the `initialize.sh` script in `scripts/other`:
 
@@ -71,6 +76,7 @@ cd /home/glaucus && dash scripts/other/initialize.sh
 
 And congratulations, you're one step closer to getting a 6M long beard xD
 
+
 ## 3. Getting all git submodules installed
 Now you have to install all of the available git submodules, simply run:
 
@@ -79,6 +85,7 @@ git submodule init && git submodule update
 ```
 
 And find yourself a good book to read because this will take a lot of time, and space (around 12 GB for the git submodules alone).
+
 
 ## 4. Getting the rest of cerata sources installed
 If you haven't realized already, not all cerata use git. Some are provided by their upstream sources as tarballs. Others use svn or mercurial.
@@ -104,6 +111,7 @@ cd ..
 
 And you should be good to go!
 
+
 ## 5. Building the cross-compilation toolchain
 The first thing you'd want to do, is build the cross-compilation toolchain. This toolchain's job is only to build the native toolchain along with several chroot cerata; hence, it's sort of minimal:
 
@@ -114,6 +122,7 @@ time dash scripts/cross/run.sh
 
 Please report the time it took you to build cross, and the CPU you're using.
 
+
 ## 6. Building the native toolchain (where I'm at)
 Here's where I'm currently stuck at. The native toolchain's job is glaucus' final toolchain intended to build everything for glaucus inside a chroot to ensure maximum host separation (only stage 1 GCC in this toolchain builds musl for this toolchain, but that's the only thing outside of the chroot that this toolchain does):
 
@@ -123,6 +132,7 @@ time dash scripts/toolchain/run.sh
 ```
 
 Please report the time it took you to build cross, and the CPU you're using.
+
 
 ## Notes
 The way the build process works is that it rsyncs the initial sources of any cerata into `temporary`. Not only this helps keep the freshly cloned upstream repositories intact, it also helps immediately clean the sources in temporary simply by providing the `--delete` to rsync.
