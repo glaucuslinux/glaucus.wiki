@@ -1,3 +1,5 @@
+* [For Awesome Voyagers](https://github.com/firasuke/glaucus/wiki/For-Awesome-Voyagers)
+
 * [Home](https://github.com/firasuke/glaucus/wiki)
   * [History](https://github.com/firasuke/glaucus/wiki/History)
   * [Introduction](https://github.com/firasuke/glaucus/wiki/Introduction)
