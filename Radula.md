@@ -9,16 +9,16 @@ It still lacks the basic functionality of a package manager, and it's written cu
 Radula should eventually:
 1. be written entirely in C
 2. list all cerata information:
-  * `name`
-  * `version`
-  * `release`
-  * `arch`
-  * `url`
-  * `checksum`
-  * `cyst`
-  * `description`
-  * `cluster`
-  * `license`
+    * `name`
+    * `version`
+    * `release`
+    * `arch`
+    * `url`
+    * `checksum`
+    * `cyst`
+    * `description`
+    * `cluster`
+    * `license`
 3. update both binary and source cerata from main git repo (would then require to provide binaries for all cerata)
 4. resolve dependencies
 5. detect orphans
