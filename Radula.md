@@ -19,6 +19,7 @@ Radula should eventually:
     * `description`
     * `cluster`
     * `license`
+
 3. update both binary and source cerata from main git repo (would then require to provide binaries for all cerata)
 4. resolve dependencies
 5. detect orphans
