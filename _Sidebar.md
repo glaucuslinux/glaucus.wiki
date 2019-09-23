@@ -23,6 +23,8 @@
   * [Binary glaucus]()
 
 * [Logs](https://github.com/firasuke/glaucus/wiki/Logs)
+  * [Chroot Logs](https://github.com/firasuke/glaucus/wiki/Chroot-Logs)
+  * [Cross Logs](https://github.com/firasuke/glaucus/wiki/Cross-Logs)
   * [System Logs](https://github.com/firasuke/glaucus/wiki/System-Logs)
   * [Toolchain Logs](https://github.com/firasuke/glaucus/wiki/Toolchain-Logs)
 
