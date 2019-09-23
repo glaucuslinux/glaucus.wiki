@@ -65,3 +65,5 @@
 * [TODO](https://github.com/firasuke/glaucus/wiki/TODO)
 
 * [Toolchain](https://github.com/firasuke/glaucus/wiki/Toolchain)
+  * [Cross-compilation Toolchain]()
+  * [Native Toolchain]()
