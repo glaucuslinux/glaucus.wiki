@@ -3,4 +3,4 @@
 - Active
 - Bleeding Edge
 - Automated
-- Non-GNU
+- Preferably Non-GNU
