@@ -6,7 +6,7 @@
   * [Naming Convention](https://github.com/firasuke/glaucus/wiki/Naming-Convention)
   * [Philosophy](https://github.com/firasuke/glaucus/wiki/Philosophy)
 
-* [Artwork](https://github.com/firasuke/glaucus/wiki/Artwork)
+* [Artwork](https://github.com/firasuke/glaucus-artwork)
 
 * [Cerata](https://github.com/firasuke/glaucus/wiki/Cerata)
   * [Ceras](https://github.com/firasuke/glaucus/wiki/Ceras)
@@ -60,7 +60,7 @@
 
   * [Variables](https://github.com/firasuke/glaucus/wiki/Variables)
 
-* [Screenshots](https://github.com/firasuke/glaucus/wiki/Screenshots)
+* [Screenshots](https://github.com/firasuke/glaucus-screenshots)
 
 * [System](https://github.com/firasuke/glaucus/wiki/System)
 
