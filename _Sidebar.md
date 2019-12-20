@@ -10,23 +10,13 @@
 * 1.7 [Architectures](https://github.com/glaucuslinux/glaucus/wiki/Architectures)
 * 1.8 [Install](https://github.com/glaucuslinux/glaucus/wiki/Install)
 
-2 [TODO](https://github.com/glaucuslinux/glaucus/wiki/TODO)
-
 3 [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
-* 3.1 [chroot](https://github.com/glaucuslinux/glaucus/wiki/backup-chroot)
-* 3.2 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/backup-toolchain)
 
 4 [cerata](https://github.com/glaucuslinux/glaucus/wiki/cerata)
 * 4.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/cerata-ceras)
 * 4.2 [patches](https://github.com/glaucuslinux/glaucus/wiki/cerata-patches)
 
 5 [logs](https://github.com/glaucuslinux/glaucus/wiki/logs)
-* 5.1 [chroot](https://github.com/glaucuslinux/glaucus/wiki/chroot-logs)
-* 5.2 [system](https://github.com/glaucuslinux/glaucus/wiki/system-logs)
-
-* 5.3 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/toolchain-logs)
-  * 5.3.1 [cross](https://github.com/glaucuslinux/glaucus/wiki/cross-toolchain-logs)
-  * 5.3.2 [native](https://github.com/glaucuslinux/glaucus/wiki/native-toolchain-logs)
 
 6 [scripts](https://github.com/glaucuslinux/glaucus/wiki/scripts)
 * 6.1 [chroot scripts](https://github.com/glaucuslinux/glaucus/wiki/chroot-scripts)
@@ -65,5 +55,5 @@
 7 [system](https://github.com/glaucuslinux/glaucus/wiki/system)
 
 8 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/toolchain)
-* 8.1 [cross-compilation toolchain]()
-* 8.2 [native toolchain]()
+
+2 [TODO](https://github.com/glaucuslinux/glaucus/wiki/TODO)
