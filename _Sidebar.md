@@ -1,4 +1,4 @@
-### 1. [Home](https://github.com/glaucuslinux/glaucus/wiki)
+1. ### [Home](https://github.com/glaucuslinux/glaucus/wiki)
 ***
 * 1.1 [Introduction](https://github.com/glaucuslinux/glaucus/wiki/Introduction)
 * 1.2 [Philosophy](https://github.com/glaucuslinux/glaucus/wiki/Philosophy)
@@ -9,7 +9,7 @@
 * 1.7 [Architectures](https://github.com/glaucuslinux/glaucus/wiki/Architectures)
 * 1.8 [Install](https://github.com/glaucuslinux/glaucus/wiki/Install)
 
-### 2. [artwork](https://github.com/glaucuslinux/artwork)
+2. ### [artwork](https://github.com/glaucuslinux/artwork)
 ***
 
 ### 3. [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
