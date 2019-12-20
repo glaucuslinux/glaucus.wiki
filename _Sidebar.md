@@ -16,13 +16,13 @@
 * 4.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/Ceras)
 * 4.2 [patches](https://github.com/glaucuslinux/glaucus/wiki/Patches)
 ***
-### 5. [glaucus.img](https://github.com/glaucuslinux/glaucus/wiki/glaucus.img)
+### 5. [chroot](https://github.com/glaucuslinux/glaucus/wiki/Chroot)
+* 5.1 [ceras]()
 ***
-### 6. [chroot](https://github.com/glaucuslinux/glaucus/wiki/Chroot)
+### 6. [cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
 * 6.1 [ceras]()
 ***
-### 7. [cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
-* 7.1 [ceras]()
+### 7. [glaucus.img](https://github.com/glaucuslinux/glaucus/wiki/glaucus.img)
 ***
 ### 8. [logs](https://github.com/glaucuslinux/glaucus/wiki/Logs)
 * 8.1 [chroot Logs](https://github.com/glaucuslinux/glaucus/wiki/Chroot-Logs)
