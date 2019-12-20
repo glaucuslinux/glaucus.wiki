@@ -1,22 +1,29 @@
 * [Home](https://github.com/glaucuslinux/glaucus/wiki)
-  * [History](https://github.com/glaucuslinux/glaucus/wiki/History)
   * [Introduction](https://github.com/glaucuslinux/glaucus/wiki/Introduction)
-  * [Naming Convention](https://github.com/glaucuslinux/glaucus/wiki/Naming-Convention)
   * [Philosophy](https://github.com/glaucuslinux/glaucus/wiki/Philosophy)
+  * [History](https://github.com/glaucuslinux/glaucus/wiki/History)
+  * [Inspiration](https://github.com/glaucuslinux/glaucus/wiki/Inspiration)
+  * [Naming Convention](https://github.com/glaucuslinux/glaucus/wiki/Naming-Convention)
+  * [Features](https://github.com/glaucuslinux/glaucus/wiki/Features)
+  * [Architectures](https://github.com/glaucuslinux/glaucus/wiki/Architectures)
 
-* [Artwork](https://github.com/glaucuslinux/artwork)
+* [artwork](https://github.com/glaucuslinux/artwork)
 
-* [Cerata](https://github.com/glaucuslinux/glaucus/wiki/Cerata)
-  * [Ceras](https://github.com/glaucuslinux/glaucus/wiki/Ceras)
-  * [Patches](https://github.com/glaucuslinux/glaucus/wiki/Patches)
+* [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
 
-* [Chroot](https://github.com/glaucuslinux/glaucus/wiki/Chroot)
-  * [Ceras]()
+* [cerata](https://github.com/glaucuslinux/glaucus/wiki/Cerata)
+  * [ceras](https://github.com/glaucuslinux/glaucus/wiki/Ceras)
+  * [patches](https://github.com/glaucuslinux/glaucus/wiki/Patches)
 
-* [Cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
-  * [Ceras]()
+* [glaucus.img](https://github.com/glaucuslinux/glaucus/wiki/glaucus.img)
 
-* [Installation](https://github.com/glaucuslinux/glaucus/wiki/Installation)
+* [chroot](https://github.com/glaucuslinux/glaucus/wiki/Chroot)
+  * [ceras]()
+
+* [cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
+  * [ceras]()
+
+* [Install](https://github.com/glaucuslinux/glaucus/wiki/Install)
   * [Source glaucus (Recommended)]()
   * [Binary glaucus]()
 
