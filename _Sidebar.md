@@ -1,3 +1,5 @@
+**Contents**
+
 1 [Home](https://github.com/glaucuslinux/glaucus/wiki)
 * 1.1 [Introduction](https://github.com/glaucuslinux/glaucus/wiki/Introduction)
 * 1.2 [Philosophy](https://github.com/glaucuslinux/glaucus/wiki/Philosophy)
