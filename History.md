@@ -1,5 +1,3 @@
-# History
-
 * glaucus started as a hobbyist project called snail back in late 2017.
 
 * The goal was to create an extremely minimal Linux based operating system that would run on modern hardware and require less than 1MB of RAM to run.
