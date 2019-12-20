@@ -7,29 +7,21 @@
 * 1.6 [Features](https://github.com/glaucuslinux/glaucus/wiki/Features)
 * 1.7 [Architectures](https://github.com/glaucuslinux/glaucus/wiki/Architectures)
 * 1.8 [Install](https://github.com/glaucuslinux/glaucus/wiki/Install)
-***
 ### 2. [artwork](https://github.com/glaucuslinux/artwork)
-***
 ### 3. [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
-***
 ### 4. [cerata](https://github.com/glaucuslinux/glaucus/wiki/Cerata)
 * 4.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/Ceras)
 * 4.2 [patches](https://github.com/glaucuslinux/glaucus/wiki/Patches)
-***
 ### 5. [chroot](https://github.com/glaucuslinux/glaucus/wiki/Chroot)
 * 5.1 [ceras]()
-***
 ### 6. [cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
 * 6.1 [ceras]()
-***
 ### 7. [glaucus.img](https://github.com/glaucuslinux/glaucus/wiki/glaucus.img)
-***
 ### 8. [logs](https://github.com/glaucuslinux/glaucus/wiki/Logs)
 * 8.1 [chroot Logs](https://github.com/glaucuslinux/glaucus/wiki/Chroot-Logs)
 * 8.2 [cross Logs](https://github.com/glaucuslinux/glaucus/wiki/Cross-Logs)
 * 8.3 [system Logs](https://github.com/glaucuslinux/glaucus/wiki/System-Logs)
 * 8.4 [toolchain Logs](https://github.com/glaucuslinux/glaucus/wiki/Toolchain-Logs)
-***
 ### 9. [scripts](https://github.com/glaucuslinux/glaucus/wiki/Scripts)
 #### 9.1 [chroot scripts]()
 * 9.1.1 [clean]()
@@ -55,13 +47,9 @@
 * 9.4.4 [radula](https://github.com/glaucuslinux/glaucus/wiki/Radula)
 * 9.4.5 [update](https://github.com/glaucuslinux/glaucus/wiki/Update)
 * 9.4.6 [variables](https://github.com/glaucuslinux/glaucus/wiki/Variables)
-***
 ### 10. [screenshots](https://github.com/glaucuslinux/glaucus-screenshots)
-***
 ### 11. [system](https://github.com/glaucuslinux/glaucus/wiki/System)
-***
 ### 12. [toolchain](https://github.com/glaucuslinux/glaucus/wiki/Toolchain)
 * 12.1 [cross-compilation Toolchain]()
 * 12.2 [native Toolchain]()
-***
 ### 13. [TODO](https://github.com/glaucuslinux/glaucus/wiki/TODO)
