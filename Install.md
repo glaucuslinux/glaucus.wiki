@@ -1,4 +1,4 @@
-## 0. Creating the `glaucus` user and group
+## 0. Create the `glaucus` user and group
 Run the following commands as root (you can skip the first command if `/etc/login.def` contains `USERGROUPS_ENAB yes` which is the default behaviour): 
 
 ```shell
@@ -17,11 +17,12 @@ Next login as `glaucus`:
 su - glaucus
 ```
 
+## 1. Clone the `glaucus` repository
 Make sure that you're in glaucus's user home directory `/home/glaucus` as that's where glaucus will be built:
 ```shell
 cd /home/glaucus
 ```
-## 1. Clone the `glaucus` repository
+
 Pick any of the following mirrors:
 * [GitHub](https://github.com/glaucuslinux/glaucus)
 * [GitLab](https://gitlab.com/glaucuslinux/glaucus)
@@ -35,7 +36,18 @@ And clone it into your existing (currently empty) working directory `/home/glauc
 git clone https://github.com/glaucuslinux/glaucus .
 ```
 
-## 2. Initialize the `glaucus` repository
+## 2. Logout and log back in
+In order for the `.bash_profile` and `.bashrc` files to take effect, you need to first logout:
+```shell
+exit
+```
+
+Then log back in:
+```shell
+su - glaucus
+```
+
+## 3. Initialize the `glaucus` repository
 Before you can commence constructing glaucus, you need to initialize the `glaucus` repository that you've cloned in order to populate it with required directories:
 ```shell
 dash /home/glaucus/scripts/initialize.sh
