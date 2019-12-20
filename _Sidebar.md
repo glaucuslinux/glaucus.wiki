@@ -29,18 +29,18 @@
 8 [chroot](https://github.com/glaucuslinux/glaucus/wiki/chroot)
 * 8.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/chroot-ceras)
 
-9 [cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
-* 9.1 [ceras]()
+9 [cross](https://github.com/glaucuslinux/glaucus/wiki/cross)
+* 9.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/cross-ceras)
 
 10 [glaucus.img](https://github.com/glaucuslinux/glaucus/wiki/glaucus.img)
 
 11 [logs](https://github.com/glaucuslinux/glaucus/wiki/Logs)
-* 11.1 [chroot Logs](https://github.com/glaucuslinux/glaucus/wiki/Chroot-Logs)
-* 11.2 [cross Logs](https://github.com/glaucuslinux/glaucus/wiki/Cross-Logs)
-* 11.3 [system Logs](https://github.com/glaucuslinux/glaucus/wiki/System-Logs)
-* 11.4 [toolchain Logs](https://github.com/glaucuslinux/glaucus/wiki/Toolchain-Logs)
+* 11.1 [chroot logs](https://github.com/glaucuslinux/glaucus/wiki/chroot-logs)
+* 11.2 [cross logs](https://github.com/glaucuslinux/glaucus/wiki/cross-logs)
+* 11.3 [system logs](https://github.com/glaucuslinux/glaucus/wiki/system-logs)
+* 11.4 [toolchain logs](https://github.com/glaucuslinux/glaucus/wiki/toolchain-logs)
 
-12 [scripts](https://github.com/glaucuslinux/glaucus/wiki/Scripts)
+12 [scripts](https://github.com/glaucuslinux/glaucus/wiki/scripts)
  * 12.1 [chroot scripts]()
    * 12.1.1 [clean]()
    * 12.1.2 [construct]()
@@ -51,7 +51,7 @@
    * 12.2.2 [construct]()
    * 12.2.3 [run]()
 
- * 12.3 [system scripts](https://github.com/glaucuslinux/glaucus/wiki/System-Scripts)
+ * 12.3 [system scripts](https://github.com/glaucuslinux/glaucus/wiki/system-scripts)
    * 12.3.1 [clean]()
    * 12.3.2 [configure]()
    * 12.3.3 [envenomate]()
@@ -61,18 +61,18 @@
    * 12.3.7 [run]()
    * 12.3.8 [usb]()
 
- * 12.4 [toolchain scripts](https://github.com/glaucuslinux/glaucus/wiki/Toolchain-Scripts)
+ * 12.4 [toolchain scripts](https://github.com/glaucuslinux/glaucus/wiki/toolchain-scripts)
    * 12.4.1 [clean]()
    * 12.4.2 [construct]()
    * 12.4.3 [run]()
-   * 12.4.4 [radula](https://github.com/glaucuslinux/glaucus/wiki/Radula)
-   * 12.4.5 [update](https://github.com/glaucuslinux/glaucus/wiki/Update)
-   * 12.4.6 [variables](https://github.com/glaucuslinux/glaucus/wiki/Variables)
+   * 12.4.4 [radula](https://github.com/glaucuslinux/glaucus/wiki/radula)
+   * 12.4.5 [update](https://github.com/glaucuslinux/glaucus/wiki/update)
+   * 12.4.6 [variables](https://github.com/glaucuslinux/glaucus/wiki/variables)
 
 13 [screenshots](https://github.com/glaucuslinux/glaucus-screenshots)
 
-14 [system](https://github.com/glaucuslinux/glaucus/wiki/System)
+14 [system](https://github.com/glaucuslinux/glaucus/wiki/system)
 
-15 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/Toolchain)
-* 15.1 [cross-compilation Toolchain]()
-* 15.2 [native Toolchain]()
+15 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/toolchain)
+* 15.1 [cross-compilation toolchain]()
+* 15.2 [native toolchain]()
