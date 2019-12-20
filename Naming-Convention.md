@@ -24,11 +24,27 @@ Just like the animal, glaucus has the following:
 
 * `envenomate`: the build script
 
+* `species`: the different available flavors/versions of glaucus
+
+* `atlanticus`: the main version of glaucus available, built with the most extreme performance optimization flags available and consists only of packages required to get a sway WM to work (a wayland only distribution or with minimal Xorg cerata required to get sway to work).
+
+* `bennettae`: the smallest version of glaucus available, built with the most extreme size optimization flags available and consists only of packages required to get it to boot (should be under 10 MB in size).
+
+* `marginatus`: the most secure version of glaucus available, built and optimized for maximum security
+
+* `thompsoni`: will be kept as a secret for now :P
+
+* `albino` or `glaucus-libre` or `libreglaucus` or `libre` or `white`: a libre version of glaucus atlanticus that hasn't been tainted with proprietary software (there exists a white albino non-pigmented glaucus atlanticus, see the image below):
+
+![_albino Glaucus atlanticus_](http://www.seaslugforum.net/images/m22627b.jpg)
+
+With full credits, Copyright ©2009-2019 Orellana, E.R., http://www.seaslugforum.net
+
 * `fleet`: distributions based on glaucus combined
 
-* `genus`: a single glaucus flavor or a single project forked from glaucus
+* `genus`: a single project forked from glaucus
 
-* `genera`: multiple glaucus flavors or multiple projects forked from glaucus
+* `genera`: multiple projects forked from glaucus
 
 * `radula`: the package manager
 
@@ -42,20 +58,6 @@ Just like the animal, glaucus has the following:
 
 * `voyagers`: multiple glaucus testers of multiple cerata maintainers
 
-
-I'm also considering adding these, as flavors for glaucus:
-
-* `bennettae`: the smallest version of glaucus available, built with the most extreme size optimization flags available and consists only of packages required to get it to boot (should be under 10 MB in size).
-
-* `atlanticus`: the main version of glaucus available, built with the most extreme performance optimization flags available and consists only of packages required to get a sway WM to work (a wayland only distribution or with minimal Xorg cerata required to get sway to work).
-
-* `albino` or `glaucus-libre` or `libreglaucus` or `libre` or `white`: a libre version of glaucus atlanticus that hasn't been tainted with proprietary software (there exists a white albino non-pigmented glaucus atlanticus, see the image below):
-
-![_albino Glaucus atlanticus_](http://www.seaslugforum.net/images/m22627b.jpg)
-
-With full credits, Copyright ©2009-2019 Orellana, E.R., http://www.seaslugforum.net
-
-* `thompsoni`: the most secure version of glaucus available, built and optimized for maximum security
 
 ## TODO
 
