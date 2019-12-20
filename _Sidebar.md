@@ -29,12 +29,12 @@
 8 [glaucus.img](https://github.com/glaucuslinux/glaucus/wiki/glaucus.img)
 
 9 [logs](https://github.com/glaucuslinux/glaucus/wiki/logs)
-* 9.1 [chroot logs](https://github.com/glaucuslinux/glaucus/wiki/chroot-logs)
-* 9.2 [system logs](https://github.com/glaucuslinux/glaucus/wiki/system-logs)
+* 9.1 [chroot](https://github.com/glaucuslinux/glaucus/wiki/chroot-logs)
+* 9.2 [system](https://github.com/glaucuslinux/glaucus/wiki/system-logs)
 
-* 9.3 [toolchain logs](https://github.com/glaucuslinux/glaucus/wiki/toolchain-logs)
-  * 9.3.1 [cross toolchain logs](https://github.com/glaucuslinux/glaucus/wiki/cross-logs)
-  * 9.3.2 [native toolchain logs](https://github.com/glaucuslinux/glaucus/wiki/native-logs)
+* 9.3 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/toolchain-logs)
+  * 9.3.1 [cross](https://github.com/glaucuslinux/glaucus/wiki/cross-toolchain-logs)
+  * 9.3.2 [native](https://github.com/glaucuslinux/glaucus/wiki/native-toolchain-logs)
 
 10 [scripts](https://github.com/glaucuslinux/glaucus/wiki/scripts)
 * 10.1 [chroot scripts](https://github.com/glaucuslinux/glaucus/wiki/chroot-scripts)
@@ -63,7 +63,7 @@
   * 10.4.3 [run](https://github.com/glaucuslinux/glaucus/wiki/toolchain-scripts-run)
   * 10.4.4 [variables](https://github.com/glaucuslinux/glaucus/wiki/toolchain-scripts-variables)
 
-11 [screenshots](https://github.com/glaucuslinux/glaucus-screenshots)
+11 [screenshots](https://github.com/glaucuslinux/screenshots)
 
 12 [system](https://github.com/glaucuslinux/glaucus/wiki/system)
 
