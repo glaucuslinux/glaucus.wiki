@@ -37,10 +37,12 @@
    * 9.1.1 [clean]()
    * 9.1.2 [construct]()
    * 9.1.3 [run]()
+
  * 9.2 [cross scripts]()
    * 9.2.1 [clean]()
    * 9.2.2 [construct]()
    * 9.2.3 [run]()
+
  * 9.3 [system scripts](https://github.com/glaucuslinux/glaucus/wiki/System-Scripts)
    * 9.3.1 [clean]()
    * 9.3.2 [configure]()
@@ -50,6 +52,7 @@
    * 9.3.6 [prepare]()
    * 9.3.7 [run]()
    * 9.3.8 [usb]()
+
  * 9.4 [toolchain scripts](https://github.com/glaucuslinux/glaucus/wiki/Toolchain-Scripts)
    * 9.4.1 [clean]()
    * 9.4.2 [construct]()
