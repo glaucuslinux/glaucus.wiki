@@ -1,1 +1,0 @@
-This page describes all variables used by glaucus for the build process.
