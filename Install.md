@@ -25,6 +25,7 @@ Pick any of the following mirrors:
 * [BitBucket](https://bitbucket.org/glaucuslinux/glaucus)
 * [Framagit](https://framagit.org/glaucuslinux/glaucus)
 * [SourceForge](https://git.code.sf.net/p/glaucuslinux/glaucus)
+
 And clone it into your existing (currently empty) working directory `/home/glaucus`:
 ```shell
 git clone https://github.com/glaucuslinux/glaucus .
