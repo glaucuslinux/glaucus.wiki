@@ -44,15 +44,35 @@ su - glaucus
 ## 3. Initialize the `glaucus` repository
 Before you can commence constructing glaucus, you need to initialize the `glaucus` repository that you've cloned in order to populate it with required directories:
 ```shell
+cd /home/glaucus
 dash /home/glaucus/scripts/initialize.sh
 ```
 
-## 4. Fetching all required sources
-
 ## 5. Constructing the toolchain
+```shell
+cd /home/glaucus
+time dash /home/glaucus/scripts/toolchain/run.sh
+```
 
 ## 6. Constructing the chroot environment
+```shell
+cd /home/glaucus
+time dash /home/glaucus/scripts/chroot/run.sh
+```
 
-## 7. Envenomate the final system
+## 7. Construct and envenomate the final system
+```shell
+cd /
+time dash /scripts/system/run.sh
+```
+
+## 8. Logout
+```shell
+exit
+```
 
 ## 8. Create a bootable image
+```shell
+cd /home/glaucus
+time dash /home/glaucus/scripts/system/img.sh
+```
