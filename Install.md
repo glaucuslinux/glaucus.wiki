@@ -1,17 +1,3 @@
-# Binary Cerata
-If you don't want to go through the hassle of building the system from source, or perhaps you don't have enough space (building from source requires at least 30 GB of free space), then binary glaucus and binary cerata are what you want.
-
-Binary glaucus currently comes in two flavors:
-1. core
-2. extra
-
-# Building from Source
-## Things to Keep in Mind
-* Building all glaucus cerata from source requires at least 30GB of free space
-* Uses the latest and greatest upstream sources with minor to no changes (closest to upstream as possible)
-* The build process is inspired from LFS, CLFS and ALFS
-* The build process is entirely automated
-
 ## 0. Creating the `glaucus` user and group
 Run the following commands as root (you can skip the first command if `/etc/login.def` contains `USERGROUPS_ENAB yes` which is the default behaviour): 
 
@@ -31,7 +17,26 @@ Next login as `glaucus`:
 su - glaucus
 ```
 
-## 1. Clone the `glaucus` Repository
+Make sure that you're in glaucus's user home directory `/home/glaucus` as that's where glaucus will be built:
 ```shell
-git clone https://github.com/firasuke/glaucus
+cd /home/glaucus
+```
+## 1. Clone the `glaucus` repository
+Pick any of the following mirrors:
+* [GitHub](https://github.com/glaucuslinux/glaucus)
+* [GitLab](https://gitlab.com/glaucuslinux/glaucus)
+* [NotABug](https://notabug.org/glaucuslinux/glaucus)
+* [BitBucket](https://bitbucket.org/glaucuslinux/glaucus)
+* [Framagit](https://framagit.org/glaucuslinux/glaucus)
+* [SourceForge](https://git.code.sf.net/p/glaucuslinux/glaucus)
+
+And clone it in your current working directory `/home/glaucus`:
+```shell
+git clone https://github.com/glaucuslinux/glaucus .
+```
+
+## 2. Initialize the `glaucus` repository
+Before you can commence constructing glaucus, you need to initialize the `glaucus` repository that you've cloned in order to populate it with required directories:
+```shell
+
 ```
