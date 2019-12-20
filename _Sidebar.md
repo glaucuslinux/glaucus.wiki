@@ -52,9 +52,9 @@
 * 9.4.1 [clean]()
 * 9.4.2 [construct]()
 * 9.4.3 [run]()
-9.5 [radula](https://github.com/glaucuslinux/glaucus/wiki/Radula)
-9.6 [update](https://github.com/glaucuslinux/glaucus/wiki/Update)
-9.7 [variables](https://github.com/glaucuslinux/glaucus/wiki/Variables)
+* 9.4.4 [radula](https://github.com/glaucuslinux/glaucus/wiki/Radula)
+* 9.4.5 [update](https://github.com/glaucuslinux/glaucus/wiki/Update)
+* 9.4.6 [variables](https://github.com/glaucuslinux/glaucus/wiki/Variables)
 ***
 ### 10. [screenshots](https://github.com/glaucuslinux/glaucus-screenshots)
 ***
