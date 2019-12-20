@@ -46,3 +46,13 @@ Before you can commence constructing glaucus, you need to initialize the `glaucu
 ```shell
 dash /home/glaucus/scripts/initialize.sh
 ```
+
+## 4. Fetching all required sources
+
+## 5. Constructing the toolchain
+
+## 6. Constructing the chroot environment
+
+## 7. Envenomate the final system
+
+## 8. Create a bootable image
