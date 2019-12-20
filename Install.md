@@ -30,7 +30,7 @@ Pick any of the following mirrors:
 * [Framagit](https://framagit.org/glaucuslinux/glaucus)
 * [SourceForge](https://git.code.sf.net/p/glaucuslinux/glaucus)
 
-And clone it in your current working directory `/home/glaucus`:
+And clone it into your existing (currently empty) working directory `/home/glaucus`:
 ```shell
 git clone https://github.com/glaucuslinux/glaucus .
 ```
@@ -38,5 +38,5 @@ git clone https://github.com/glaucuslinux/glaucus .
 ## 2. Initialize the `glaucus` repository
 Before you can commence constructing glaucus, you need to initialize the `glaucus` repository that you've cloned in order to populate it with required directories:
 ```shell
-
+dash /home/glaucus/scripts/initialize.sh
 ```
