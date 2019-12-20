@@ -1,4 +1,3 @@
-# QEMU
 Although glaucus is intended to be run natively on any `x86-64` machine, it's still in under heavy development and only runs under QEMU for now.
 
 The commands here are only to get the img files up and running (meaning that it still needs more research on how to get the best performance with QEMU, while staying extremely lightweight. Relevant QEMU flags also need to be investigated).
