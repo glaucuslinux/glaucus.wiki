@@ -14,7 +14,7 @@
 
 * One year later, the goal was accomplished. snail booted successfully and ran in under 1MB of RAM.
 
-  ![snail](https://github.com/glaucuslinux/glaucus/raw/master/screenshots/snail.png)
+  ![snail](https://github.com/glaucuslinux/screenshots/raw/master/screenshots/snail.png)
 
 * However, snail was extreme, it used an extremely minimal kernel configuration (based on DOTSLASHLINUX kernel configuration guides) and `dash` as its sole shell, suckless sbase and ubase for userland and sinit/svc as an init system/service manager respectively. The root filesystem was also read-only.
 
