@@ -1,27 +1,23 @@
 **Contents**
 
 1 [Home](https://github.com/glaucuslinux/glaucus/wiki)
-* 1.1 [Introduction](https://github.com/glaucuslinux/glaucus/wiki/Introduction)
-* 1.2 [Philosophy](https://github.com/glaucuslinux/glaucus/wiki/Philosophy)
-* 1.3 [History](https://github.com/glaucuslinux/glaucus/wiki/History)
-* 1.4 [Inspiration](https://github.com/glaucuslinux/glaucus/wiki/Inspiration)
-* 1.5 [Naming Convention](https://github.com/glaucuslinux/glaucus/wiki/Naming-Convention)
-* 1.6 [Features](https://github.com/glaucuslinux/glaucus/wiki/Features)
-* 1.7 [Architectures](https://github.com/glaucuslinux/glaucus/wiki/Architectures)
-* 1.8 [Install](https://github.com/glaucuslinux/glaucus/wiki/Install)
 
-2 [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
+2 [History](https://github.com/glaucuslinux/glaucus/wiki/History)
 
-3 [cerata](https://github.com/glaucuslinux/glaucus/wiki/cerata)
-* 3.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/cerata-ceras)
-* 3.2 [patches](https://github.com/glaucuslinux/glaucus/wiki/cerata-patches)
+3 [Naming Convention](https://github.com/glaucuslinux/glaucus/wiki/Naming-Convention)
 
-4 [logs](https://github.com/glaucuslinux/glaucus/wiki/logs)
+4 [Install](https://github.com/glaucuslinux/glaucus/wiki/Install)
 
-5 [scripts](https://github.com/glaucuslinux/glaucus/wiki/scripts)
+5 [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
 
-6 [system](https://github.com/glaucuslinux/glaucus/wiki/system)
+6 [cerata](https://github.com/glaucuslinux/glaucus/wiki/cerata)
 
-7 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/toolchain)
+7 [logs](https://github.com/glaucuslinux/glaucus/wiki/logs)
 
-8 [TODO](https://github.com/glaucuslinux/glaucus/wiki/TODO)
+8 [scripts](https://github.com/glaucuslinux/glaucus/wiki/scripts)
+
+9 [system](https://github.com/glaucuslinux/glaucus/wiki/system)
+
+10 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/toolchain)
+
+11 [TODO](https://github.com/glaucuslinux/glaucus/wiki/TODO)
