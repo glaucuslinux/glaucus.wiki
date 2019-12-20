@@ -12,7 +12,7 @@ Next login as `glaucus`:
 ```shell
 su - glaucus
 ```
-***
+
 ## 1. Clone the `glaucus` repository
 Make sure that you're in glaucus's user home directory `/home/glaucus` as that's where glaucus will be built:
 ```shell
@@ -30,7 +30,7 @@ And clone it into your existing (currently empty) working directory `/home/glauc
 ```shell
 git clone https://github.com/glaucuslinux/glaucus .
 ```
-***
+
 ## 2. Logout and log back in
 In order for the `.bash_profile` and `.bashrc` files to take effect, you need to first logout:
 ```shell
@@ -40,7 +40,7 @@ Then log back in:
 ```shell
 su - glaucus
 ```
-***
+
 ## 3. Initialize the `glaucus` repository
 Before you can commence constructing glaucus, you need to initialize the `glaucus` repository that you've cloned in order to populate it with required directories:
 ```shell
