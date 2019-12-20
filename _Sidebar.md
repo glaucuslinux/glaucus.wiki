@@ -19,13 +19,15 @@
 5 [artwork](https://github.com/glaucuslinux/artwork)
 
 6 [backup](https://github.com/glaucuslinux/glaucus/wiki/backup)
+* 6.1 [chroot](https://github.com/glaucuslinux/glaucus/wiki/backup-chroot)
+* 6.2 [toolchain](https://github.com/glaucuslinux/glaucus/wiki/backup-toolchain)
 
-7 [cerata](https://github.com/glaucuslinux/glaucus/wiki/Cerata)
-* 7.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/Ceras)
-* 7.2 [patches](https://github.com/glaucuslinux/glaucus/wiki/Patches)
+7 [cerata](https://github.com/glaucuslinux/glaucus/wiki/cerata)
+* 7.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/cerata-ceras)
+* 7.2 [patches](https://github.com/glaucuslinux/glaucus/wiki/cerata-patches)
 
-8 [chroot](https://github.com/glaucuslinux/glaucus/wiki/Chroot)
-* 8.1 [ceras]()
+8 [chroot](https://github.com/glaucuslinux/glaucus/wiki/chroot)
+* 8.1 [ceras](https://github.com/glaucuslinux/glaucus/wiki/chroot-ceras)
 
 9 [cross](https://github.com/glaucuslinux/glaucus/wiki/Cross)
 * 9.1 [ceras]()
