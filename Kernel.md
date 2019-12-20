@@ -1,4 +1,3 @@
-# Kernel
 glaucus uses the Linux kernel built from the latest upstream sources with configuration options into render it bootable.
 
 Its configuration options are inspired from the famous [DOTSLASHLINUX Kernel Configuration Guides](https://web.archive.org/web/20180226135953/https://www.dotslashlinux.com/post/the-linux-kernel-configuration-guide-part-1-introduction/), who also happens to be the lead developer of glaucus ;)
