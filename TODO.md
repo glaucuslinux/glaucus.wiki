@@ -1,5 +1,3 @@
-# TODO
-
 1. Fix smdev/nldev/nltrigger/nlmon
 
 2. Replace musl malloc with Jemalloc (always without relying on environment variable)
