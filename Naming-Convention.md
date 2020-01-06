@@ -50,7 +50,7 @@ With full credits, Copyright ©2009-2019 Orellana, E.R., http://www.seaslugforum
 
 * `sac`: a single directory that holds the build result of a single `ceras`
 
-* `sacs`: multiple directories that hold the build result of multiple `cerata
+* `sacs`: multiple directories that hold the build result of multiple `cerata`
 
 * `venom`: a single directory that contains the final xz tarball of a `sac` along with a checksum file that hashes its contents, both of which are obtained after running `envenomate`
 
