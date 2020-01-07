@@ -30,11 +30,9 @@ Just like the animal, glaucus has the following:
 
 * `bennettae`: the smallest version of glaucus available, built with the most extreme size optimization flags available and consists only of packages required to get it to boot (should be under 10 MB in size).
 
-* `marginatus`: the most secure version of glaucus available, built and optimized for maximum security
-
 * `thompsoni`: will be kept as a secret for now :P
 
-* `albino` or `glaucus-libre` or `libreglaucus` or `libre` or `white`: a libre version of glaucus atlanticus that hasn't been tainted with proprietary software (there exists a white albino non-pigmented glaucus atlanticus, see the image below):
+* `albino`: a libre version of glaucus atlanticus that hasn't been tainted with proprietary software (there exists a white albino non-pigmented glaucus atlanticus, see the image below):
 
 ![_albino Glaucus atlanticus_](http://www.seaslugforum.net/images/m22627b.jpg)
 
