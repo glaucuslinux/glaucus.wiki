@@ -48,25 +48,25 @@ cd /home/glaucus
 dash /home/glaucus/scripts/initialize.sh
 ```
 
-## 5. Constructing the toolchain
+## 4. Constructing the toolchain
 ```shell
 cd /home/glaucus
 time dash /home/glaucus/scripts/toolchain/run.sh
 ```
 
-## 6. Constructing the chroot environment
+## 5. Constructing the chroot environment
 ```shell
 cd /home/glaucus
 time dash /home/glaucus/scripts/chroot/run.sh
 ```
 
-## 7. Construct and envenomate the final system
+## 6. Construct and envenomate the final system
 ```shell
 cd /
 time dash /scripts/system/run.sh
 ```
 
-## 8. Logout
+## 7. Logout
 ```shell
 exit
 ```
